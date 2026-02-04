@@ -59,7 +59,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "fpga-utn.kicad_prl",
+    "filename": "azukar-fpga.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

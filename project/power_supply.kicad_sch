@@ -1391,250 +1391,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMBZ5231BLT3G:MMBZ5231BLT3G"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Z"
-				(at 19.05 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "MMBZ5231BLT3G"
-				(at 19.05 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SOT96P237X111-3N"
-				(at 19.05 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MMBZ5221BLT1-D.PDF"
-				(at 19.05 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "225 mW Rating on FR-4 or FR-5 Board; Zener Voltage Range - 2.4 V to 91 V; Package Designed for Optimal Automated Board Assembly; Small Package Size for High Density Applications; ESD Rating of Class 3 (>16 KV) per Human Body Model Mechanical Characteristics; CASE: Void-free, transfer-molded, thermosetting plastic case; FINISH: Corrosion resistant finish, easily solderable; MAXIMUM CASE TEMPERATURE FOR SOLDERING PURPOSES: 260C for 10 Seconds; POLARITY: Cathode indicated by polarity band; FLAMMABILITY RATING:"
-				(at 0.254 -3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.11"
-				(at 19.05 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "863-MMBZ5231BLT3G"
-				(at 19.05 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/MMBZ5231BLT3G?qs=P4IOph%252Bbot9YMab1%2FyZ%2Fgw%3D%3D"
-				(at 19.05 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "onsemi"
-				(at 19.05 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "MMBZ5231BLT3G"
-				(at 19.05 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "MMBZ5231BLT3G_0_1"
-				(polyline
-					(pts
-						(xy 8.89 1.27) (xy 8.89 -1.27) (xy 11.43 0) (xy 8.89 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 1.27) (xy 11.43 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 0) (xy 8.89 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MMBZ5231BLT3G_1_1"
-				(polyline
-					(pts
-						(xy 11.43 1.27) (xy 10.8326 1.8977)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -1.27) (xy 11.9856 -1.9697)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 6.35 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 6.35 3.81 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -2635,6 +2391,18 @@
 		(uuid "1b993fb9-cb53-4bf4-a764-3aa89154c888")
 	)
 	(rectangle
+		(start 241.3 81.28)
+		(end 249.555 88.9)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3a24e0e5-1a02-43e3-bd8c-6e8878a3ba47")
+	)
+	(rectangle
 		(start 62.23 77.47)
 		(end 69.85 87.63)
 		(stroke
@@ -2656,6 +2424,17 @@
 			(justify left)
 		)
 		(uuid "2433086a-e0de-4867-adc0-1456c8f769f5")
+	)
+	(text "R4: opcional (no es necesario con TLV76112).\nAsegura la carga mínima de 10 mA requerida por reguladores 1117 de 1,2 V\n(en caso de usar un AMS1117 verificado como estable con capacitores cerámicos)"
+		(exclude_from_sim no)
+		(at 186.944 109.982 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "926f14cd-e7b6-4820-ae38-88ee2290a724")
 	)
 	(text "Protección contra descargas electrostáticas.\n\nSe puede eliminar si no se desea, puenteando\nlas líneas de datos D- y D+ en la huella."
 		(exclude_from_sim no)
@@ -2681,10 +2460,10 @@
 		(uuid "022f1e0f-78d9-4b2d-9d5e-af77804bd02d")
 	)
 	(junction
-		(at 139.7 76.2)
+		(at 110.49 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0ada9c3f-ef53-470d-8520-4cce43435b08")
+		(uuid "0767dc7c-0afc-42b0-b1a6-2dbd2bfcf612")
 	)
 	(junction
 		(at 82.55 76.2)
@@ -2711,12 +2490,6 @@
 		(uuid "2a05ada3-44e8-43fd-86c6-b76c67160509")
 	)
 	(junction
-		(at 102.87 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d74a3a1-fd91-436e-a29c-4241264d730f")
-	)
-	(junction
 		(at 210.82 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2741,12 +2514,6 @@
 		(uuid "4eb096c1-ba89-4e98-a0a4-e0d040ca4f24")
 	)
 	(junction
-		(at 127 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54ddf1da-20c4-4d29-aee5-e26b8146128c")
-	)
-	(junction
 		(at 151.13 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2763,12 +2530,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66d3f99d-3025-46be-a48f-6618cfa26003")
-	)
-	(junction
-		(at 139.7 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d6a2680-99a7-44dd-8fa5-e0a0ef526c7c")
 	)
 	(junction
 		(at 233.68 76.2)
@@ -2801,10 +2562,10 @@
 		(uuid "94bdfee5-02ce-4246-9954-2e540cff5deb")
 	)
 	(junction
-		(at 127 76.2)
+		(at 135.89 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "95a2e088-cd71-4f03-b3df-ece0245385b0")
+		(uuid "9bcf0fe7-35ae-4f03-9afd-fca2f74d2893")
 	)
 	(junction
 		(at 257.81 76.2)
@@ -2841,6 +2602,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd0e7bcb-7b4d-4876-a442-c4c6092fb801")
+	)
+	(junction
+		(at 135.89 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e30665d2-9e8d-46f1-9ae7-bb0be8854b23")
 	)
 	(junction
 		(at 233.68 96.52)
@@ -2894,6 +2661,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 76.2) (xy 120.65 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09584a45-d4da-4a38-ac5e-c211287efd87")
+	)
+	(wire
+		(pts
 			(xy 71.12 81.28) (xy 71.12 83.82)
 		)
 		(stroke
@@ -2904,17 +2681,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 96.52) (xy 151.13 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "101e031d-af28-4fa0-8537-ffa8a9b2f553")
-	)
-	(wire
-		(pts
-			(xy 127 96.52) (xy 139.7 96.52)
+			(xy 110.49 96.52) (xy 135.89 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2941,6 +2708,16 @@
 			(type default)
 		)
 		(uuid "150aff84-9dab-4c1e-bd22-05943762cd69")
+	)
+	(wire
+		(pts
+			(xy 135.89 96.52) (xy 151.13 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2a4f0a-e385-4e90-8efc-a1bd8ed18c1d")
 	)
 	(wire
 		(pts
@@ -3004,23 +2781,13 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 76.2) (xy 102.87 76.2)
+			(xy 82.55 76.2) (xy 110.49 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3645e025-573e-47e3-aac9-8626b36fd4af")
-	)
-	(wire
-		(pts
-			(xy 102.87 88.9) (xy 102.87 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36f71efd-f782-43e5-b452-b7324c3a99e1")
 	)
 	(wire
 		(pts
@@ -3074,13 +2841,23 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 76.2) (xy 139.7 81.28)
+			(xy 135.89 76.2) (xy 135.89 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "51512092-fde6-4119-8951-7527e985ae60")
+	)
+	(wire
+		(pts
+			(xy 135.89 76.2) (xy 143.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538bb052-935e-481f-b2e1-2afdcdd89fb0")
 	)
 	(wire
 		(pts
@@ -3134,7 +2911,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 76.2) (xy 139.7 76.2)
+			(xy 125.73 76.2) (xy 135.89 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3154,7 +2931,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 88.9) (xy 127 96.52)
+			(xy 110.49 88.9) (xy 110.49 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3184,7 +2961,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 88.9) (xy 139.7 96.52)
+			(xy 135.89 88.9) (xy 135.89 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3231,16 +3008,6 @@
 			(type default)
 		)
 		(uuid "7fbb1e60-f6c8-45bf-885b-3c12f851f662")
-	)
-	(wire
-		(pts
-			(xy 139.7 76.2) (xy 143.51 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80379665-a0d2-4fc7-ac5e-81f3fca8b07b")
 	)
 	(wire
 		(pts
@@ -3334,7 +3101,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 76.2) (xy 127 81.28)
+			(xy 110.49 76.2) (xy 110.49 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3371,16 +3138,6 @@
 			(type default)
 		)
 		(uuid "9f33dea2-1345-455e-92e2-3efe6c2d05a6")
-	)
-	(wire
-		(pts
-			(xy 102.87 96.52) (xy 127 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a201d207-b23e-4c0c-965e-7deb75b0c82d")
 	)
 	(wire
 		(pts
@@ -3421,26 +3178,6 @@
 			(type default)
 		)
 		(uuid "aea11cb3-b754-4fed-aa4d-acccc92885f9")
-	)
-	(wire
-		(pts
-			(xy 102.87 76.2) (xy 102.87 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b108d86b-3fd3-4e00-b834-0dfd3f26d357")
-	)
-	(wire
-		(pts
-			(xy 127 76.2) (xy 130.81 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1fbf9cd-6da9-469f-95bc-fa3852f92f83")
 	)
 	(wire
 		(pts
@@ -3661,16 +3398,6 @@
 			(type default)
 		)
 		(uuid "f80d13a4-01bc-4792-8be5-28f9d9d2d3d8")
-	)
-	(wire
-		(pts
-			(xy 102.87 76.2) (xy 127 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbc996bd-f9cf-4da3-b09f-e00d5c85e782")
 	)
 	(wire
 		(pts
@@ -4793,7 +4520,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 139.7 85.09 0)
+		(at 135.89 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4804,7 +4531,7 @@
 		(fields_autoplaced yes)
 		(uuid "37467172-5457-4b9b-900a-abee33b12ad1")
 		(property "Reference" "C2"
-			(at 143.51 83.8199 0)
+			(at 139.7 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4815,7 +4542,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 143.51 86.3599 0)
+			(at 139.7 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4826,7 +4553,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 140.6652 88.9 0)
+			(at 136.8552 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4837,7 +4564,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B104KBCNFN.do"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +4575,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +4586,7 @@
 			)
 		)
 		(property "Fabricante" "Samsung"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4870,7 +4597,7 @@
 			)
 		)
 		(property "Código del fabricante (Order Code)" "CL31B104KBCNFNC"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4881,7 +4608,7 @@
 			)
 		)
 		(property "Código del vendedor (Provider Order Code)" " 187-CL31B104KBCNFNC"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4892,7 +4619,7 @@
 			)
 		)
 		(property "Package" "1206"
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,7 +4630,7 @@
 			)
 		)
 		(property "Hoja de datos del vendedor" ""
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4914,7 +4641,7 @@
 			)
 		)
 		(property "Link del vendedor" ""
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4925,7 +4652,7 @@
 			)
 		)
 		(property "Nombre de la hoja de datos" ""
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4936,7 +4663,7 @@
 			)
 		)
 		(property "Tecnología" ""
-			(at 139.7 85.09 0)
+			(at 135.89 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5710,7 +5437,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 133.35 76.2 90)
+		(at 123.19 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5720,7 +5447,7 @@
 		(dnp no)
 		(uuid "8113f6ec-701e-4199-9056-970761e2eefd")
 		(property "Reference" "FB1"
-			(at 133.604 73.152 90)
+			(at 123.444 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5730,7 +5457,7 @@
 			)
 		)
 		(property "Value" "FerriteBead_Small"
-			(at 133.3119 72.39 90)
+			(at 123.1519 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5468,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1206_3216Metric"
-			(at 133.35 77.978 90)
+			(at 123.19 77.978 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,7 +5479,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792141.pdf"
-			(at 133.35 76.2 0)
+			(at 123.19 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5490,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 133.35 76.2 0)
+			(at 123.19 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5501,7 @@
 			)
 		)
 		(property "Package" "1206"
-			(at 133.35 76.2 0)
+			(at 123.19 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5512,7 @@
 			)
 		)
 		(property "Hoja de datos del vendedor" ""
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5523,7 @@
 			)
 		)
 		(property "Link del vendedor" ""
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5807,7 +5534,7 @@
 			)
 		)
 		(property "Nombre de la hoja de datos" ""
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,7 +5545,7 @@
 			)
 		)
 		(property "Tecnología" ""
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +5556,7 @@
 			)
 		)
 		(property "Código del fabricante (Order Code)" "742792141"
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +5567,7 @@
 			)
 		)
 		(property "Código del vendedor (Provider Order Code)" "710-742792141"
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5578,7 @@
 			)
 		)
 		(property "Fabricante" "Wurth Elektronik"
-			(at 133.35 76.2 90)
+			(at 123.19 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5886,10 +5613,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8dbe3fdc-5d9c-4f4f-adcb-8da001e05fc8")
 		(property "Reference" "C7"
-			(at 237.49 83.8199 0)
+			(at 236.474 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5900,7 +5626,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 237.49 86.3599 0)
+			(at 236.474 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6645,7 +6371,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 127 85.09 0)
+		(at 110.49 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6656,7 +6382,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7ccc47d-96c6-4609-af94-3020b2125615")
 		(property "Reference" "C1"
-			(at 130.81 83.8199 0)
+			(at 114.3 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6667,7 +6393,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 130.81 86.3599 0)
+			(at 114.3 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6678,7 +6404,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 127.9652 88.9 0)
+			(at 111.4552 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6689,7 +6415,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B103KHFNFN.do"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6700,7 +6426,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6711,7 +6437,7 @@
 			)
 		)
 		(property "Fabricante" "Samsung"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6722,7 +6448,7 @@
 			)
 		)
 		(property "Código del fabricante (Order Code)" "CL31B103KHFNFNE"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6733,7 +6459,7 @@
 			)
 		)
 		(property "Código del vendedor (Provider Order Code)" "187-CL31B103KHFNFNE"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6744,7 +6470,7 @@
 			)
 		)
 		(property "Package" "1206"
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6755,7 +6481,7 @@
 			)
 		)
 		(property "Hoja de datos del vendedor" ""
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6766,7 +6492,7 @@
 			)
 		)
 		(property "Link del vendedor" ""
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6777,7 +6503,7 @@
 			)
 		)
 		(property "Nombre de la hoja de datos" ""
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6514,7 @@
 			)
 		)
 		(property "Tecnología" ""
-			(at 127 85.09 0)
+			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,197 +6934,6 @@
 			(project "azukar-fpga"
 				(path "/fadb8841-cd7a-4174-937d-7c393e857c90/addbb95a-5ecf-43db-ab5f-45b593a9e920"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MMBZ5231BLT3G:MMBZ5231BLT3G")
-		(at 102.87 95.25 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d4859400-d013-4345-986f-9d137df1bdfd")
-		(property "Reference" "Z1"
-			(at 106.68 83.5421 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "MMBZ5231BLT3G"
-			(at 106.68 86.0821 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MMBZ5231BLT3G:SOT96P237X111-3N"
-			(at 197.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MMBZ5221BLT1-D.PDF"
-			(at 297.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "225 mW Rating on FR-4 or FR-5 Board; Zener Voltage Range - 2.4 V to 91 V; Package Designed for Optimal Automated Board Assembly; Small Package Size for High Density Applications; ESD Rating of Class 3 (>16 KV) per Human Body Model Mechanical Characteristics; CASE: Void-free, transfer-molded, thermosetting plastic case; FINISH: Corrosion resistant finish, easily solderable; MAXIMUM CASE TEMPERATURE FOR SOLDERING PURPOSES: 260C for 10 Seconds; POLARITY: Cathode indicated by polarity band; FLAMMABILITY RATING:"
-			(at 106.426 94.996 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.11"
-			(at 497.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "863-MMBZ5231BLT3G"
-			(at 597.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/MMBZ5231BLT3G?qs=P4IOph%252Bbot9YMab1%2FyZ%2Fgw%3D%3D"
-			(at 697.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "onsemi"
-			(at 797.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "MMBZ5231BLT3G"
-			(at 897.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Fabricante" "onsemi"
-			(at 102.87 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Código del fabricante (Order Code)" "MMBZ5231BLT3G"
-			(at 102.87 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Código del vendedor (Provider Order Code)" "863-MMBZ5231BLT3G"
-			(at 102.87 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOT-223-3"
-			(at 102.87 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4228126-3b11-4aa0-886f-69070ad45300")
-		)
-		(pin "2"
-			(uuid "d58569c0-084c-4ddf-bafa-7d1df89383f2")
-		)
-		(pin "3"
-			(uuid "84b7b912-cad8-4eb8-bbb1-6c6b98d0414f")
-		)
-		(instances
-			(project "azukar-fpga"
-				(path "/fadb8841-cd7a-4174-937d-7c393e857c90/addbb95a-5ecf-43db-ab5f-45b593a9e920"
-					(reference "Z1")
 					(unit 1)
 				)
 			)

@@ -8512,7 +8512,7 @@
 		)
 		(uuid "ff388fc3-e520-4a7f-897a-32251687bd38")
 	)
-	(label "LED5"
+	(label "LED4"
 		(at 252.73 35.56 90)
 		(effects
 			(font
@@ -8522,7 +8522,7 @@
 		)
 		(uuid "016fd64a-787c-4b11-869c-51ab555ff739")
 	)
-	(label "BOT4"
+	(label "BTN4_"
 		(at 190.5 49.53 180)
 		(effects
 			(font
@@ -8532,7 +8532,7 @@
 		)
 		(uuid "0291e590-0a7e-4035-8b31-147a348a4598")
 	)
-	(label "BOT7"
+	(label "BTN1_"
 		(at 151.13 143.51 90)
 		(effects
 			(font
@@ -8542,7 +8542,7 @@
 		)
 		(uuid "03791669-5f00-46b7-8a93-5d2debded4f3")
 	)
-	(label "BOT2"
+	(label "BTN6_"
 		(at 190.5 44.45 180)
 		(effects
 			(font
@@ -8552,7 +8552,7 @@
 		)
 		(uuid "0a6214ba-ff67-4e57-ba16-efc94ea167a8")
 	)
-	(label "BOT1"
+	(label "BTN7_"
 		(at 36.83 143.51 90)
 		(effects
 			(font
@@ -8562,7 +8562,7 @@
 		)
 		(uuid "0a8c7899-a8ac-4f2f-961d-c2c233129427")
 	)
-	(label "LED6"
+	(label "LED5"
 		(at 256.54 35.56 90)
 		(effects
 			(font
@@ -8572,7 +8572,7 @@
 		)
 		(uuid "158abc08-5522-45f1-859b-607fca5d9df2")
 	)
-	(label "BOT4"
+	(label "BTN4_"
 		(at 93.98 143.51 90)
 		(effects
 			(font
@@ -8582,7 +8582,7 @@
 		)
 		(uuid "18e2597f-3e3d-4d80-ae25-7e40174ae4af")
 	)
-	(label "LED4"
+	(label "LED3"
 		(at 248.92 35.56 90)
 		(effects
 			(font
@@ -8592,7 +8592,7 @@
 		)
 		(uuid "26da1f58-329d-4a45-9c81-26c6591d9309")
 	)
-	(label "BOT3"
+	(label "BTN5_"
 		(at 74.93 143.51 90)
 		(effects
 			(font
@@ -8602,7 +8602,7 @@
 		)
 		(uuid "2ae2b488-e7f8-4174-8165-83f5eb58a1d6")
 	)
-	(label "LED5"
+	(label "LED4"
 		(at 142.24 60.96 180)
 		(effects
 			(font
@@ -8612,7 +8612,7 @@
 		)
 		(uuid "2c0f18a9-9f47-43de-ad46-9fc3efb50bce")
 	)
-	(label "LED1"
+	(label "LED0"
 		(at 142.24 50.8 180)
 		(effects
 			(font
@@ -8622,7 +8622,7 @@
 		)
 		(uuid "34c0302f-50bd-4492-a573-73324a25ab73")
 	)
-	(label "LED4"
+	(label "LED3"
 		(at 142.24 58.42 180)
 		(effects
 			(font
@@ -8632,7 +8632,7 @@
 		)
 		(uuid "429a4494-54f2-4a07-b03d-476a1cec7307")
 	)
-	(label "LED2"
+	(label "LED1"
 		(at 241.3 35.56 90)
 		(effects
 			(font
@@ -8642,7 +8642,7 @@
 		)
 		(uuid "4db20e54-7f2a-42c3-9403-6c22a91833f4")
 	)
-	(label "BOT6"
+	(label "BTN2_"
 		(at 132.08 143.51 90)
 		(effects
 			(font
@@ -8652,7 +8652,7 @@
 		)
 		(uuid "5a8b84a2-d106-4472-a3fd-078f1954225e")
 	)
-	(label "LED1"
+	(label "LED0"
 		(at 237.49 35.56 90)
 		(effects
 			(font
@@ -8662,7 +8662,7 @@
 		)
 		(uuid "5e4b7112-f34e-4485-b069-f1390fa35bf8")
 	)
-	(label "LED7"
+	(label "LED6"
 		(at 260.35 35.56 90)
 		(effects
 			(font
@@ -8672,7 +8672,7 @@
 		)
 		(uuid "74f8155d-1f4e-46a9-908a-94356eec1db1")
 	)
-	(label "LED8"
+	(label "LED7"
 		(at 142.24 68.58 180)
 		(effects
 			(font
@@ -8682,7 +8682,7 @@
 		)
 		(uuid "769f77c3-d785-4918-8b0f-87f6083c6c3a")
 	)
-	(label "LED6"
+	(label "LED5"
 		(at 142.24 63.5 180)
 		(effects
 			(font
@@ -8692,7 +8692,7 @@
 		)
 		(uuid "785f0589-e64c-470d-9406-6bd049480b1a")
 	)
-	(label "BOT6"
+	(label "BTN2_"
 		(at 190.5 54.61 180)
 		(effects
 			(font
@@ -8702,7 +8702,7 @@
 		)
 		(uuid "7cd17340-6f9d-49f3-9729-732461b1e983")
 	)
-	(label "BOT8"
+	(label "BTN0_"
 		(at 190.5 59.69 180)
 		(effects
 			(font
@@ -8712,7 +8712,7 @@
 		)
 		(uuid "8a4cc143-9ac2-49c3-9d69-03bc1bc512e9")
 	)
-	(label "LED8"
+	(label "LED7"
 		(at 264.16 35.56 90)
 		(effects
 			(font
@@ -8722,7 +8722,7 @@
 		)
 		(uuid "8aacca0f-01e2-4e19-b0af-d222d54f95cb")
 	)
-	(label "LED3"
+	(label "LED2"
 		(at 142.24 55.88 180)
 		(effects
 			(font
@@ -8732,7 +8732,7 @@
 		)
 		(uuid "8e94216e-47c8-4c60-8642-dcde3d90b84a")
 	)
-	(label "LED7"
+	(label "LED6"
 		(at 142.24 66.04 180)
 		(effects
 			(font
@@ -8742,7 +8742,7 @@
 		)
 		(uuid "8f74c285-3318-498d-b84c-44c19ad7f3da")
 	)
-	(label "BOT2"
+	(label "BTN6_"
 		(at 55.88 143.51 90)
 		(effects
 			(font
@@ -8752,7 +8752,7 @@
 		)
 		(uuid "9791908d-bad4-414a-ac12-b22d6bfa5e27")
 	)
-	(label "LED2"
+	(label "LED1"
 		(at 142.24 53.34 180)
 		(effects
 			(font
@@ -8762,7 +8762,7 @@
 		)
 		(uuid "9bce359b-77ae-461a-bfd4-18ebacc6c670")
 	)
-	(label "BOT3"
+	(label "BTN5_"
 		(at 190.5 46.99 180)
 		(effects
 			(font
@@ -8772,7 +8772,7 @@
 		)
 		(uuid "9d21a938-d5c5-4082-bd0e-24bcce21d724")
 	)
-	(label "BOT8"
+	(label "BTN0_"
 		(at 170.18 143.51 90)
 		(effects
 			(font
@@ -8782,7 +8782,7 @@
 		)
 		(uuid "ba1eb2bf-6c15-410f-a171-d76c31cce38f")
 	)
-	(label "BOT5"
+	(label "BTN3_"
 		(at 190.5 52.07 180)
 		(effects
 			(font
@@ -8792,7 +8792,7 @@
 		)
 		(uuid "d744d9d8-4e74-4273-92cf-c82d22cacb6e")
 	)
-	(label "LED3"
+	(label "LED2"
 		(at 245.11 35.56 90)
 		(effects
 			(font
@@ -8802,7 +8802,7 @@
 		)
 		(uuid "d907c107-839e-4222-9ec0-186104a5e2c2")
 	)
-	(label "BOT7"
+	(label "BTN1_"
 		(at 190.5 57.15 180)
 		(effects
 			(font
@@ -8812,7 +8812,7 @@
 		)
 		(uuid "e5d995ce-1c55-43d7-99b7-f66f7028c549")
 	)
-	(label "BOT5"
+	(label "BTN3_"
 		(at 113.03 143.51 90)
 		(effects
 			(font
@@ -8822,7 +8822,7 @@
 		)
 		(uuid "efb11d92-6afa-4dc7-9dcf-7974cda04b75")
 	)
-	(label "BOT1"
+	(label "BTN7_"
 		(at 190.5 41.91 180)
 		(effects
 			(font

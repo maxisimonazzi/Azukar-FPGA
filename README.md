@@ -8,13 +8,15 @@
 ![GitHub Repo stars](https://img.shields.io/github/stars/maxisimonazzi/Azukar-FPGA)
 ![License](https://img.shields.io/github/license/maxisimonazzi/Azukar-FPGA)
 ![Open Hardware](https://img.shields.io/badge/Open%20Hardware-OSHWA%20Compatible-success)
-![KiCad](https://img.shields.io/badge/Designed%20with-KiCad%209-blue)
+![KiCad](https://img.shields.io/badge/Designed%20with-KiCad%2010-blue)
 ![FPGA](https://img.shields.io/badge/FPGA-Education-orange)
 ![Board](https://img.shields.io/badge/Board_Revision-2.0-violet)
 ![Status](https://img.shields.io/badge/status-active%20development-yellow)
 
-![Front Preview](images/board-front.png)
-![Back Preview](images/board-back.png)
+![Azukar FPGA v2.0 front view with the side connectors installed](images/board-front.png)
+![Azukar FPGA v2.0 back view with the updated LED and button labels](images/board-back.png)
+
+[Perspective render](images/azukar-hero.png) · [3D models and editable Blender scene](images/3d/LEEME.md)
 
 # English
 
@@ -37,7 +39,7 @@ At the same time, this is meant to be a solid platform for lab work and academic
 
 ## Features
 
-AZUKAR is an FPGA-based digital logic platform with fully open hardware design files, created and maintained in KiCad 9. It is intended to work smoothly with open-source synthesis and programming workflows, so the learning experience doesn’t depend on proprietary tools.
+AZUKAR is an FPGA-based digital logic platform with fully open hardware design files, maintained in KiCad 10. It is intended to work smoothly with open-source synthesis and programming workflows, so the learning experience doesn’t depend on proprietary tools.
 
 From the start, the board is designed with education in mind: the I/O and peripherals are chosen to support typical lab exercises and digital design practice. The overall architecture is modular and extensible, so it can grow with new experiments, add-ons, and future improvements.
 
@@ -123,7 +125,7 @@ Además, el objetivo es que sirva como una plataforma sólida para uso académic
 
 ## Características
 
-AZUKAR es una plataforma de lógica digital basada en FPGA, con archivos de diseño de hardware totalmente abiertos y desarrollados en KiCad 9. La placa está pensada para integrarse bien con herramientas de síntesis y programación de código abierto, para que el flujo de trabajo sea accesible y fácil de replicar.
+AZUKAR es una plataforma de lógica digital basada en FPGA, con archivos de diseño de hardware totalmente abiertos y mantenidos en KiCad 10. La placa está pensada para integrarse bien con herramientas de síntesis y programación de código abierto, para que el flujo de trabajo sea accesible y fácil de replicar.
 
 También se priorizó el uso educativo: las entradas/salidas y los periféricos apuntan a cubrir prácticas típicas de laboratorio y ejercicios de diseño digital. La arquitectura, además, es modular y extensible, lo que permite sumar ideas, módulos y mejoras con el tiempo.
 

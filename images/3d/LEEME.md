@@ -1,23 +1,21 @@
 # Azukar FPGA — modelo para web
 
-Modelo de presentación generado a partir del proyecto KiCad suministrado. Se mantienen los cuatro conectores laterales, el USB, los pulsadores y los componentes del proyecto. No se modificó el ZIP original.
+Modelo de presentación generado a partir de [la placa de KiCad](../../project/azukar-fpga.kicad_pcb), revisión 2.0 de la rama `pcb-rev2.0` en `b5df868`. Se retiró Z1 y se mantuvieron los cuatro conectores laterales. R4 figura como opcional en el esquema y se muestra montada, como en el ensamblaje por defecto de KiCad. El dorso muestra la serigrafía actualizada para LED 0–7 y BTN0_–BTN7_.
 
 ## Qué archivo usar
 
-- **azukar-web.glb**: 2.178.696 bytes (2,18 MB). Primera opción para reemplazar el modelo en un visor moderno. Texturas incluidas, sin decodificador de geometría adicional. El visor debe soportar KHR_mesh_quantization y EXT_texture_webp.
-- **azukar-web-meshopt.glb**: 1.314.468 bytes (1,31 MB). Misma geometría y materiales, comprimidos con Meshopt. Requiere soporte de EXT_meshopt_compression; el decodificador clásico y su licencia están en vendor/.
-- **azukar-poster.webp**: 91.058 bytes (91 KB), fondo transparente. Imagen inicial recomendada para la página.
-- **azukar-front.webp / azukar-back.webp**: vistas de frente y dorso, de unos 110 y 95 KB.
-- **azukar-hero.png / azukar-front.png / azukar-back.png**: renders PNG transparentes de mayor calidad.
-- **azukar-editable.blend**: escena editable de Blender 5.0.1 con texturas empaquetadas, cámara e iluminación. No necesitás Blender para mostrar los GLB en la web.
+- [azukar-web.glb](azukar-web.glb) — 2.231.512 bytes (2,23 MB). Incluye texturas y usa KHR_mesh_quantization y EXT_texture_webp.
+- [azukar-web-meshopt.glb](azukar-web-meshopt.glb) — 1.324.508 bytes (1,32 MB). Misma geometría y materiales, comprimidos con Meshopt. Requiere EXT_meshopt_compression. El decodificador clásico y su licencia están en [vendor/](vendor/).
+- [azukar-poster.webp](azukar-poster.webp) — 93.964 bytes (94 KB). Versión liviana y transparente del render hero.
+- [Frente WebP](azukar-front.webp) y [dorso WebP](azukar-back.webp) — 121 KB y 105 KB.
+- [Hero PNG](azukar-hero.png), [frente PNG](azukar-front.png) y [dorso PNG](azukar-back.png) — renders transparentes de mayor calidad. Las copias de `images/` se usan en el README.
+- [azukar-editable.blend](azukar-editable.blend) — escena de Blender 5.0.1 con las seis texturas empaquetadas, cámara e iluminación. Abre en Previsualización de material.
 
 Las dimensiones del PCB se mantienen en 100 × 75 × 1,6 mm. glTF utiliza metros. La cara de componentes apunta hacia +Y en el GLB. La escena Blender conserva la cara de componentes hacia +Z.
 
 ## Qué se optimizó
 
-La exportación completa de referencia del mismo proyecto, con pistas, pads, zonas, máscara y serigrafía como geometría, medía 23.832.564 bytes. Contenía 463.670 triángulos y 29.004 primitivas. No es una medición del antiguo archivo del sitio.
-
-Los dos GLB finales tienen 59.827 triángulos y 20 primitivas: aproximadamente 87 % menos triángulos y 99,93 % menos primitivas. Las primitivas son lotes de geometría/material, no una medición literal de todas las llamadas de dibujo del navegador: sombras y otras pasadas pueden sumar llamadas.
+Los dos GLB tienen 63.216 triángulos y 18 primitivas. Las primitivas son lotes de geometría y material. Sombras y otras pasadas pueden sumar llamadas de dibujo en el visor.
 
 - Las 200 vías pequeñas se representan mediante textura/relieve superficial, sin cilindros ni perforaciones internas.
 - Se conservan las 85 perforaciones de las huellas; se simplifica su contorno.
@@ -53,11 +51,9 @@ Referencias oficiales: [carga en model-viewer](https://modelviewer.dev/examples/
 
 ## Verificación y alcance
 
-Los GLB cargaron sin errores JavaScript en Edge/Chromium con model-viewer 4.3.1. Se revisaron las vistas de frente, dorso y perspectiva. La prueba local comprobó que no se solicita el GLB ni la biblioteca del visor antes de pulsar el botón.
+Se revisaron los renders de frente, dorso y perspectiva. Se reabrió el Blender para comprobar las seis texturas empaquetadas y el modo de previsualización. El validador glTF no encontró errores ni advertencias en los dos GLB. El validador no inspecciona internamente los datos comprimidos de Meshopt.
 
-El validador glTF no encontró errores ni advertencias. Para Meshopt, el validador declara que no inspecciona internamente la extensión comprimida; su carga se comprobó además en el navegador. Las pruebas funcionales con CPU limitada a 4× no sustituyen una medición en teléfonos reales y con la red del sitio.
+La landing de Azukar Toolbox usa el WebP de perspectiva como imagen inicial y monta el GLB Meshopt al pulsar «Explorar en 3D».
 
-La integración en la página existente queda pendiente: no se encontró el código del sitio en la carpeta de trabajo original durante esta tarea. Este paquete no cambia ningún despliegue.
-
-Se usaron KiCad 10.0, Blender 5.0.1 y gltfpack 1.2. No se utilizó IA generativa para reconstruir componentes, logos o circuitos. Los derechos y licencias del diseño y de los modelos fuente se mantienen; el procesamiento no los cambia.
+Se usaron KiCad 10.0, Blender 5.0.1 y gltfpack 1.2. La [atribución del diseño y de los modelos](ATTRIBUTION.txt) acompaña al editable y a los GLB.
 

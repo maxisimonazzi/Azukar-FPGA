@@ -1,0 +1,19 @@
+Azukar FPGA Version 2.0 (2026)
+Hardware design and PCB artwork © M. Simonazzi and V. Gomez Espeche.
+License: CERN Open Hardware Licence Version 2 — Permissive (CERN-OHL-P-2.0).
+See ../../LICENSE and ../../ATTRIBUTION.md.
+
+Source: project/azukar-fpga.kicad_pcb, pcb-rev2.0, commit b5df868.
+Renders and assembled models processed with KiCad 10.0, Blender 5.0.1,
+and meshoptimizer/gltfpack 1.2.
+
+The assembled models include KiCad Packages3D community models under
+CC-BY-SA-4.0 with the KiCad library exception for electronic designs and
+generated files. They also include models from the KiCad project for
+Würth LEDs, an Amphenol USB connector, ECS oscillators and TS04 pushbuttons.
+The SnapMagic model terms for the pushbuttons and an ECS oscillator are
+included with their source models under ../../project/libraries/3rd_party/.
+Third-party models retain their original terms.
+
+Uses meshoptimizer. Copyright © 2016–2025 Arseny Kapoulkine.
+See vendor/meshoptimizer-LICENSE.txt.

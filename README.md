@@ -63,7 +63,7 @@ This board is intended to be used in real learning environments: university cour
 
 AZUKAR follows open hardware principles:
 
-- Schematics and PCB files available
+- Schematics and PCB files available. View the [LED and button schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmaxisimonazzi%2FAzukar-FPGA%2Fblob%2Fmain%2Fproject%2Fperifericos.kicad_sch&view=schematic) and [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmaxisimonazzi%2FAzukar-FPGA%2Fblob%2Fmain%2Fproject%2Fazukar-fpga.kicad_pcb&view=pcb) in your browser.
 - Reproducible fabrication workflow
 - Community-driven development
 
@@ -149,7 +149,7 @@ Esta placa está pensada para usarse en entornos reales de aprendizaje: cursos u
 
 AZUKAR sigue principios de hardware abierto:
 
-- Esquemáticos y archivos de PCB disponibles
+- Esquemáticos y archivos de PCB disponibles. Podés ver el [esquemático de los LED y pulsadores](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmaxisimonazzi%2FAzukar-FPGA%2Fblob%2Fmain%2Fproject%2Fperifericos.kicad_sch&view=schematic) y el [diseño del PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmaxisimonazzi%2FAzukar-FPGA%2Fblob%2Fmain%2Fproject%2Fazukar-fpga.kicad_pcb&view=pcb) en el navegador.
 - Flujo de fabricación reproducible
 - Desarrollo impulsado por la comunidad
 
